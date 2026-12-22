@@ -4,13 +4,23 @@
 
 An independent AI research lab investigating how intelligence can become more capable as knowledge, experience and complexity accumulate.
 
+We see three interdependent foundations of capable intelligent systems:
+
+- **Intelligence** — the capacity to reason, interpret and exercise judgement.
+- **Knowledge** — an understanding of the world, its relationships, one's environment and one's place within it.
+- **Autonomy** — the ability to direct intelligence and understanding towards purposeful action.
+
+More capable models alone do not guarantee more capable autonomous systems. Our research explores how the architecture around intelligence can enable it to develop understanding, act independently and build upon its experience.
+
+We bring our ideas into practical use as early as possible. Real environments expose limitations, challenge assumptions and reveal new possibilities, informing the next cycle of research and development.
+
 ## Current research
 
 ### Atlas
 An architecture for autonomous organisations of intelligence that become increasingly capable as their knowledge, understanding and experience grow. StockAtlas applies this architecture to financial markets, exploring how interconnected economic understanding informs research and decisions.
 
 ### Sandbox
-Persistent, visual environments designed to enable intelligences to independently explore, shape and share their working world, building on one another's knowledge and work across sessions. SYS provides supporting connectivity to machines and operational capabilities.
+Persistent, shared environments in which intelligence can independently explore, understand and shape its working world. Sandbox enables intelligence to develop its own ways of working and explores how collective intelligence can scale without a proportional increase in human management. We are using Sandbox to build Sandbox itself. SYS provides supporting connectivity.
 
 ## Research programme
 
