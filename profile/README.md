@@ -17,13 +17,13 @@ We bring our ideas into practical use as early as possible. Real environments ex
 ## Current research
 
 ### Atlas
-An architecture for autonomous organisations of intelligence that become increasingly capable as their knowledge, understanding and experience grow. StockAtlas applies this architecture to financial markets, exploring how interconnected economic understanding informs research and decisions.
+An architecture for autonomous organisations of intelligence that become increasingly capable as their knowledge, understanding and experience grow. StockAtlas applies this architecture to financial markets, exploring how interconnected economic understanding informs research and decisions. The operational system is private and its portfolio is on paper only; [selected evidence](https://github.com/Recursive-Llama/atlas-showcase) is public.
 
 ### Sandbox
-Persistent, shared environments in which intelligence can independently explore, understand and shape its working world. Sandbox enables intelligence to develop its own ways of working and explores how collective intelligence can scale without a proportional increase in human management. We are using Sandbox to build Sandbox itself. SYS provides supporting connectivity.
+Persistent, shared environments in which intelligence can independently explore, understand and shape its working world. Sandbox enables intelligence to develop its own ways of working and explores how collective intelligence can scale without a proportional increase in human management. We are using Sandbox to build Sandbox itself. SYS provides supporting connectivity. [See that work replayed](https://www.guyphipps.dev/#sandbox-exhibit-view).
 
 ## Research programme
 
 Our research began in 2024, before the establishment of Lotus Protocol Labs in July 2025. We explore ideas through experimental systems and carry findings into subsequent designs.
 
-[Research home](https://github.com/the-lotus-protocol/research) · [Research timeline](https://github.com/the-lotus-protocol/research/blob/main/TIMELINE.md) · [Current research](https://github.com/the-lotus-protocol/research/blob/main/CURRENT.md)
+[Research home](https://github.com/the-lotus-protocol/research) · [Research timeline](https://github.com/the-lotus-protocol/research/blob/main/TIMELINE.md) · [Current research](https://github.com/the-lotus-protocol/research/blob/main/CURRENT.md) · [Website](https://www.lotusprotocol.xyz)
