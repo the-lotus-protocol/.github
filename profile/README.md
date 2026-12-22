@@ -6,8 +6,8 @@ An independent AI research lab investigating how intelligence can become more ca
 
 ## Current research
 
-### Stock Atlas
-An autonomous research organisation designed to investigate complex economic developments, challenge its understanding and accumulate knowledge that informs future research and decisions.
+### Atlas
+An architecture for autonomous organisations of intelligence that become increasingly capable as their knowledge, understanding and experience grow. StockAtlas applies this architecture to financial markets, exploring how interconnected economic understanding informs research and decisions.
 
 ### Sandbox
 Persistent, visual environments designed to enable intelligences to independently explore, shape and share their working world, building on one another's knowledge and work across sessions. SYS provides supporting connectivity to machines and operational capabilities.
